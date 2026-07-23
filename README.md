@@ -39,7 +39,7 @@ Turning ideas into scalable, user-friendly web applications.
 ## 💻 Skills
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python, html, css, mysql, git, github, vscode"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,mysql,git,github,vscode"/>
 </p>
 
 ---
@@ -51,14 +51,6 @@ Turning ideas into scalable, user-friendly web applications.
 - 📚 Learning Django Framework
 - 💡 Solving DSA Problems
 - 🤝 Contributing to Open Source
-
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishchandh-02&layout=compact&theme=tokyonight"/>
-</p>
 
 ---
 
