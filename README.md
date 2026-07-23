@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4DB,100:0083B0&height=220&section=header&text=Hi%20👋%20I'm%20Manish M%20L&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4DB,100:0083B0&height=220&section=header&text=Hi%20👋%20I'm%20Manish%20L&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </p>
 
 <h1 align="center">Python Full Stack Developer 💻</h1>
