@@ -1,5 +1,6 @@
 ## Hi I am Manish 👋
 
+*Education*
 <!--
 **manishchandh-02/manishchandh-02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
